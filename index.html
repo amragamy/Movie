@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie</title>
+    <link rel="stylesheet" href="Css/all.min.css">
+    <link rel="stylesheet" href="Css/bootstrap.min.css">
+    <link rel="stylesheet" href="Css/style.css">
+    <link rel="stylesheet" href="Css/media.css">
+</head>
+<body>
+    
+    <!-- Aside -->
+    <aside id="aside" class="bg-black text-white vh-100 d-flex flex-column justify-content-between">
+        <!-- List -->
+        <ul class="list-unstyled p-4 mt-1 text-capitalize">
+            <li style="--i:1">now Playing</li>
+            <li style="--i:2">popular</li>
+            <li style="--i:3">top Rated</li>
+            <li style="--i:4">trending</li>
+            <li style="--i:5">upcoming</li>
+            <li style="--i:6"><a href="#contact" class="text-decoration-none text-white">contact US</a></li>
+        </ul>
+        <!-- Info -->
+        <div class="info pb-1 ps-1" style="--i:7">
+            <div class="font-aw pb-3 ps-3">
+                <i class="fab fa-facebook-f me-2"></i>
+                <i class="fab fa-twitter me-2"></i>
+                <i class="fas fa-globe ms-1"></i>
+            </div>
+            <p class="text-center w-75">Copyright Â© 2019 All Rights Reserved.</p>
+        </div> 
+        <!-- Menu bar -->
+        <div class="menu-bar d-flex flex-column justify-content-between align-items-center py-4">
+            <!-- Image -->
+            <div class="image text-center"><img class="w-50" src="images/logo.png" alt="icon"></div>
+            <!-- Icons -->
+            <div class="w-100 text-end px-1 pb-5 mb-5" style="color: #414658">
+                <i id="menu_icon" class="fas fa-align-justify fa-times fs-2" ></i>
+                <i id="close_icon" class="fa-solid fa-xmark fs-2 d-none"></i>
+            </div>
+            <div class="d-flex flex-column" style="color: black; font-size:15px">
+                <i class="fas fa-globe pb-2"></i>
+                <i class="fas fa-share-alt"></i>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Search section -->
+    <div class="search-section">
+        <div class="container py-4 ps-5 pe-0">
+            <div class="inputs d-flex justify-content-center">
+                <!-- Input1 -->
+                <input type="search" 
+                class="m-3 form-control bg-black p-2 border-0 border-bottom border-2 border-secondary text-white rounded-0"
+                placeholder="get movies by word.."
+                id="by_word"
+                >
+                <!-- Input2 -->
+                <input type="search" 
+                class="m-3 form-control bg-black p-2 border-0 border-bottom border-2 border-secondary text-white rounded-0"
+                placeholder="search...."
+                id="current-posts"
+                >
+            </div>
+        </div> 
+    </div>
+   
+
+    <!-- Home -->
+    <div class="home">
+        <div class="container p-5 pt-3 pe-0">
+            <div class="parent px-5">
+                <div class="row gy-4"></div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Form -->
+    <div class="form" id="contact">
+        <div class="container p-5">
+            <!-- Contact title -->
+            <div class="contact-title text-white w-50 ms-5 pt-5 pb-2">
+                <h2 class="pt-4">Contact Us....</h2>
+            </div>
+            <!-- Contact form -->
+            <div class="row g-3 px-5">
+                <div class="col-12 col-md-6 p-2">
+                    <input type="text" 
+                    class=" form-control bg-black p-2 border-0 border-bottom border-2 border-secondary text-white rounded-0"
+                    placeholder="Enter your Name"
+                    >
+                </div>
+                <div class="col-md-6 col-12 p-2">
+                    <input type="text" 
+                    class=" form-control bg-black p-2 border-0 border-bottom border-2 border-secondary text-white rounded-0"
+                    placeholder="Enter your Email"
+                    >
+                </div>
+                <div class="col-md-6 col-12 p-2">
+                    <input type="text" 
+                    class=" form-control bg-black p-2 border-0 border-bottom border-2 border-secondary text-white rounded-0"
+                    placeholder="Enter Phone"
+                    >
+                </div>
+                <div class="col-md-6 col-12 p-2">
+                    <input type="number" 
+                    class=" form-control bg-black p-2 border-0 border-bottom border-2 border-secondary text-white rounded-0"
+                    placeholder="Enter Age"
+                    >
+                </div>
+                <div class="col-md-6 col-12 p-2">
+                    <input type="password" 
+                    class=" form-control bg-black p-2 border-0 border-bottom border-2 border-secondary text-white rounded-0"
+                    placeholder="Enter Password"
+                    >
+                </div>
+                <div class="col-md-6 col-12 p-2">
+                    <input type="password" 
+                    class="form-control bg-black p-2 border-0 border-bottom border-2 border-secondary text-white rounded-0"
+                    placeholder="Enter Repassword"
+                    >
+                </div>
+                <button type="submit" class="btn btn-outline-danger ms-3 form-control-color">Submit</button>
+            </div>
+        </div> 
+    </div>
+    
+
+    <!-- alert -->
+    <div id="alert" class="box p-1 bg-light d-flex justify-content-start align-items-center position-fixed">
+        <i class="fa-solid fa-check m-2" style="color:#080"></i>
+        <span class="m-1 ">Now Playing</span>
+    </div>
+
+
+    <!-- Loading Layer -->
+    <div class="load-layer position-absolute top-0 start-0 end-0 vh-100 d-flex justify-content-center align-items-center">
+       <div class="load"></div>
+    </div>
+    
+    <!-- Scroll-UP -->
+    <button class="fixed-button"><i class="fa fa-angle-up"></i></button>
+
+    <script src="Js/bootstrap.bundle.min.js"></script>
+    <script src="Js/main.js"></script>
+</body>
+</html>

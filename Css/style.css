@@ -1,0 +1,161 @@
+:root{
+    --primary-color: #000;
+    --secondary-color: #FFF;
+    --widthAside: 20%;
+    --widthMenubar: 65px;
+}
+body{
+    background-color: var(--primary-color);
+    position: relative;
+    overflow-x: hidden
+}
+*{
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+}  
+
+/* Aside (side navbar)*/
+aside{
+    width: var(--widthMenubar);
+    position: fixed;
+    transition: 0.9s;
+    z-index: 999;
+}
+ul li{
+    margin-bottom: 11%;
+    transform: translateY(2000px);
+    transition-property: transform ,opacity, color;
+    transition-duration: 0.7s, 0.7s, 0.7s;
+    transition-delay: calc(var(--i) * 0.2s), calc(var(--i) * 0.2s), 0s;
+    cursor: pointer;
+}
+aside .info{
+    transform: translateY(2000px);
+    transition-property: transform ,opacity;
+    transition-duration: 0.7s;
+    transition-delay: calc(var(--i) * 0.2s);
+}
+aside i{
+    cursor: pointer;
+    transition: 0.7s;
+}
+ul li a{
+    transition: 0.7s;
+}
+ul li:hover, ul li a:hover, aside .font-aw i:hover{
+    color: #f00 !important;
+}
+aside .info p{
+    font-size:15px;
+    color: #DDD;
+}
+.menu-bar{
+   width: var(--widthMenubar);
+   height: 100vh;
+   position: absolute;
+   right: 0;
+   background: var(--secondary-color);
+}
+/* End aside */
+
+
+/* inputs */
+.search-section .inputs input{
+    width: 42% !important;
+}
+input::placeholder{
+    text-align: center;
+    color: grey !important;
+}
+.form .container .row input{
+    width: 98% !important;
+    margin-bottom: 12px;
+}
+.form .container .row button{
+    width: 90px !important;
+}
+.form .container .row button:active{
+    box-shadow: 0px 0px 10px 1px rgb(224, 27, 27)
+}
+/* End inputs */
+
+
+/* Home */
+.child .image{
+    position: relative;
+    overflow: hidden;
+}
+.overlay{
+  background: rgba(255, 255, 255, 0.6);
+  color: var(--primary-color);
+  transition: 0.9s;
+  transform: translateY(1000px);
+}
+.child .image:hover .overlay{
+  transform: translateY(0px)
+}
+/* End home */
+
+
+/* alert */
+.box{
+    top:90px;
+    right:0;
+    width: 200px;
+    transform: translateX(200px);
+    transition: 0.6s;
+}
+/* End alert */
+
+
+/* Loading Layer*/
+.load-layer{
+    z-index: 999999;
+    background: linear-gradient(135deg, #141e30, #243b55);
+}
+.load-layer .load{
+    background-color: #BBB;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 6px solid rgba(255, 255, 255, 0.2);
+    border-top: 6px solid var(--secondary-color);
+    box-shadow: 0 0 20px rgba(255,255,255,0.6);
+    animation: animate 0.5s linear 0s infinite; 
+}
+@keyframes animate{
+    0%{
+        transform: rotate(-360deg);
+    }
+}
+/* End Loading Layer */
+
+/* scroll-up */
+.fixed-button{
+    width: 40px;
+    height: 40px;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    border: 3px solid var(--secondary-color);
+    border-radius: 50%;
+    box-shadow: 0px 0px 10px var(--secondary-color);
+    cursor: pointer;
+    transition: 0.5s;
+    display: none;
+}
+.fixed-button:hover{
+    background-color: var(--primary-color);
+    border: 3px solid var(--primary-color);
+}
+.fixed-button:hover i{
+    color: var(--secondary-color);
+}
+.fixed-button i{
+    font-size: 19px;
+}
+
+/* End scroll-up */

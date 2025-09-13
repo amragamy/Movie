@@ -1,0 +1,103 @@
+/* Ipad Device */
+@media (max-width: 1025px){
+  :root{
+    --widthAside: 31%;
+  }
+  
+  ul li{
+    font-size: 24px;
+  }
+
+  aside .info p, aside .info .font-aw{
+    font-size: 24px;
+  }
+
+  .home .child h2{
+    font-size: 14px; 
+  }
+  .home .child p{
+    font-size: 10px; 
+  }
+
+  .fixed-button{
+    right: 5px; 
+  }
+}
+/* Mobile Device */
+@media (max-width: 576px){
+  :root{
+    --widthAside: 40%;
+    --widthMenubar: 40px;
+  }
+
+  ul li{
+    font-size: 14px;
+  }
+
+  aside .info p, aside .info .font-aw{
+    font-size: 14px;
+  }
+
+  .search-section .inputs{
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .search-section .inputs input{
+    width: 68% !important; 
+  }
+  
+  .home .child h2{
+    font-size: 14px; 
+  }
+  .home .child p{
+    font-size: 10px; 
+  }
+
+  .contact-title h2{
+    font-size: 20px; 
+  }
+
+  .fixed-button{
+    right: 3px; 
+  }
+}
+@media (max-width: 391px){
+  ul{
+    margin-left: -10px !important;
+  }
+
+  aside .info{
+    padding-left: 0px !important;
+  }
+
+  aside .info .font-aw{
+    padding-left: 13px !important;
+  }
+
+  .home .child h2{
+    margin-top: 14px; 
+  }
+}
+@media (max-width: 360px){
+  ul{
+    margin-left: -14px !important;
+  }
+
+  aside .info{
+    padding-right: 6px !important;
+  }
+
+  aside .info .font-aw{
+    padding-left: 8px !important;
+  } 
+}
+@media (max-width: 345px){
+  ul{
+    margin-left: -19px !important;
+  }
+  
+  aside .info .font-aw{
+    padding-left: 3px !important;
+  }
+}
